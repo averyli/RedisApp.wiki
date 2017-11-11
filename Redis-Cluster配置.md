@@ -43,9 +43,13 @@ redis-server redis.windows.conf
 3.安装ruby
 cd ruby/bin
 gem install redis
+
 4.redis-trib.rb在redis/src下，运行它需要ruby环境
+
 5.ruby redis-trib.rb create --replicas 127.0.0.1:6100 127.0.0.1：6200 127.0.0.1：6300 127.0.0.1：6400 127.0.0.1：6500 127.0.0.1：6600
+
 6.redis cluster至少6个节点，replicas设置每个住节点一个从节点
+
 7.redis启动完毕
 
 
