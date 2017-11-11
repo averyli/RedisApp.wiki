@@ -4,6 +4,12 @@ cluster.name: elasticsearch
 #此节点的名称
 node.name: "es-node1"
 
+#存放索引等信息在磁盘上
+node.data: true
+
+#表示为master节点
+node.master: true
+
 #此节点是绑定一个Ipv4或Ipv6地址，可以是假的
 network.bind_host: 192.168.1.103
 
@@ -19,7 +25,7 @@ http.port: 9200
 #节点间互相发现ping时所用超时时间
 discovery.zen.ping.timeout: 120s
 
-#需要发现的节点集合，包括其自身
+#需要发现的初始主节点集合，包括其自身
 discovery.zen.ping.unicast.hosts: ["192.168.1.103:9300", "192.168.1.103:9301"]
 
 windows上启动ElasticSearch
