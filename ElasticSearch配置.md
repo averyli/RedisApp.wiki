@@ -21,3 +21,8 @@ discovery.zen.ping.timeout: 120s
 
 #需要发现的节点集合，包括其自身
 discovery.zen.ping.unicast.hosts: ["192.168.1.103:9300", "192.168.1.103:9301"]
+
+windows上启动ElasticSearch
+start elasticsearch.bat
+
+安装head插件，提供elasticsearch可视化操作
