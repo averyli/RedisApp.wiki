@@ -15,7 +15,6 @@ databases 16
 save 900 1
 save 300 10
 save 60 10000
-
 #是否压缩rdb文件
 rdbcompression yes 
 dbfilename dump-6200.rdb
@@ -27,7 +26,6 @@ appendfilename "appendonly-6100.aof"
 appendfsync everysec
 #从不主动去fsync，依赖于操作系统的写磁盘机制
 # appendfsync no
-
 #AOF重写，AOF文件最小64M
 auto-aof-rewrite-percentage 100
 auto-aof-rewrite-min-size 64mb
