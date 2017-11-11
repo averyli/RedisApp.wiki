@@ -4,28 +4,36 @@ windows版安装
 
 #声明此节点为CLuster节点
 cluster-enabled yes
+
 #此节点加入集群后会生成nodes.6100.conf
 cluster-config-file nodes-6100.conf
 port 6100
 bind 127.0.0.1
+
 #redis log文件路径
 logfile "6200.log"
+
 #redis数据库数目,但是redis3.0后的 cluster只能够实用index 0
  databases 16 
  save 900 1
  save 300 10
  save 60 10000
+
 #是否压缩rdb文件
  rdbcompression yes 
  dbfilename dump-6200.rdb
+
 #进行AOF持久化配置，持久化时，若AOF和RDB都启用，先进行AOF，在进行RDB
  appendonly yes
  appendfilename "appendonly-6100.aof"
+
 # appendfsync always，每次redis执行完命令，就行进行持久化
+
 # 每秒持久化一次
 appendfsync everysec
-#从不主动去fsync，依赖于操作系统的写磁盘机制
-# appendfsync no
+
+#appendfsync no，从不主动去fsync，依赖于操作系统的写磁盘机制
+
 #AOF重写，AOF文件最小64M
  auto-aof-rewrite-percentage 100
  auto-aof-rewrite-min-size 64mb
