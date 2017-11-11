@@ -27,9 +27,9 @@ logfile "6200.log"
  appendonly yes
  appendfilename "appendonly-6100.aof"
 
-# appendfsync always，每次redis执行完命令，就行进行持久化
+#appendfsync always，每次redis执行完命令，就行进行持久化
 
-# 每秒持久化一次
+#每秒持久化一次
 appendfsync everysec
 
 #appendfsync no，从不主动去fsync，依赖于操作系统的写磁盘机制
