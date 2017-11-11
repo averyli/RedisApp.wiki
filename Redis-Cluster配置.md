@@ -1,6 +1,7 @@
 windows版安装
 
-一. 配置redis.windows.conf
+
+一.   配置redis.windows.conf
 
 #声明此节点为CLuster节点
 cluster-enabled yes
@@ -48,7 +49,8 @@ gem install redis
 7.redis启动完毕
 
 
-二.node.conf
+二.  node.conf
+
 f96b282ab0bae8b74f11a517968abedd6d4edef1 127.0.0.1:6200 master - 0 1510331053592 2 connected 5461-10922
 2c7ed157ff6aedf35ea0147a2c3d6810bcdc1615 127.0.0.1:6600 slave 39759eba5a4b0d22cf8228bd52d759cace113527 0 1510331054595 6 connected
 cd1647fa994ecd2cdeb9f8c5a6aaec38891a6696 127.0.0.1:6500 slave f96b282ab0bae8b74f11a517968abedd6d4edef1 0 1510331055597 5 connected
