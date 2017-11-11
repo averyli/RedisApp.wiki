@@ -36,10 +36,11 @@ appendfsync everysec
 #appendfsync no，从不主动去fsync，依赖于操作系统的写磁盘机制
 
 #AOF重写，AOF文件最小64M
- auto-aof-rewrite-percentage 100
- auto-aof-rewrite-min-size 64mb
+auto-aof-rewrite-percentage 100
+auto-aof-rewrite-min-size 64mb
 2.然后启动各个redis实例
 redis-server redis.windows.conf
+
 3.安装ruby
 cd ruby/bin
 gem install redis
